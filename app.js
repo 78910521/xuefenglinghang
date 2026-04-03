@@ -19,10 +19,10 @@ const CONFIG = {
     API_URL: 'https://e1571619-7413-4a5c-9cc3-c22e28b6885c.dev.coze.site/stream_run',
     
     // TODO: 替换为你的易班AppID
-    YIBAN_APP_ID: 'yb12345678xxxxxx',
+    YIBAN_APP_ID: '8390406f7e1a5f39',
     
     // TODO: 替换为你的易班AppSecret
-    YIBAN_APP_SECRET: 'abcdefghijklmnopqrstuvwxyz'
+    YIBAN_APP_SECRET: '289557800f066d27ecb706da2798218b'
 };
 
 // ==================== 全局变量 ====================
